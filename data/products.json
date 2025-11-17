@@ -1,0 +1,63 @@
+[
+  {
+    "id": 1,
+    "name": "Giày Chạy Bộ UltraBoost",
+    "category": "Giày chạy bộ nam",
+    "price": 2500000,
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAkGKNu4YM2duYbLJdSjTEsTmf61DOjexpgikIQwGiinr69wfnItHhbMj9SdAXu84bilCPZe3l-V8CRQSSYFu2OIDwhHZti8rpmEwqF1gS5FoLfps7RvIFd4KWSG4awVdYDCvgVaqIGWFllFgK_NM8gfbOHkQIxmmN5uBHYSV_WWLhybE02xT6pZ1kK54q6DQupvtN5kDj59MjZpZp_LeZuqQZi7Y4Fur0OTnNZzILkirWQ_996eslRJkZ-5q4TtVMJrvBi5aI1fIMv",
+    "size": 42,
+    "colors": ["red", "blue", "black", "white"],
+    "brand": "Adidas"
+  },
+  {
+    "id": 2,
+    "name": "Quần Short Thể Thao Pro",
+    "category": "Quần áo nam",
+    "price": 550000,
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBjrvYoJzWzOVT1N9jdGMCecsaNExWrA1Evn86OIXN35pOh3qq3ZL_cQlh1l4Nq_7xUR93QqgAge_fjGQ5arTt8SDQFUIhoQDndZ8cGgSIupOYyQ1756B34kpGsaxUalO0H_PVP40BzGJNRmO65f14ucqAaUQiNTPGNI3ITMgvdrIkYR54ogbxJV57-pRD-8EXLVQeBC1quD0-fiBUty4nACfy9vLnhH4qDUtCNQwULpYROZVxBRiez559qlyV55OIQ9pvZlfAznDWS",
+    "size": "L",
+    "colors": ["black", "white"],
+    "brand": "Nike"
+  },
+  {
+    "id": 3,
+    "name": "Vapor Sprint X",
+    "category": "Giày chạy bộ nam",
+    "price": 2880000,
+    "original_price": 3600000,
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDS28gZ4t9P6Om1BakJSUDDgFBHbsbIAZ86mAUsVAUcUHA3WTiIoRm156nQW9trlVa-jjwbJzeTQLCOCeDDJKUG2dht1Uwr__wIxdpj4sXviWZcWzIymIdfy43-w8-h3fRp_aVvwWrFRWq8XbS4aOXhXV4xxGpIAboqWvhgKZNq5h5vlUa6XwnPZ5ZIQEYfcninhYF6DCNFhFcculCVb3_ANrmJwXBe_pZsx394nl8s-aBSb0bVp2WdPAnOZpKi5o8Vliy3_O5omk-R",
+    "size": 44,
+    "colors": ["red", "black"],
+    "brand": "Puma"
+  },
+  {
+    "id": 4,
+    "name": "Air Glide Pro",
+    "category": "Giày tập luyện nữ",
+    "price": 4320000,
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD23p5eFYfJ09zW0UbJUJfyD3Me84n0REGiGK5VR4L41dVO8X3DwtVGBufIMFPfth6NBUYACETMGAm0NDpYSkSFMDc4J5_UGmpn9TKGkFYFQMePwpNPpElJQ8rKLQo0mUSAVmNo0ODdTJBLcZKuyszTg_4E0fKnhStihDSmCSyt471uuzT9W0Fb0jqb687-JhYcYNofovWBC6nIlhuAuoZh1fn1pS-GPm0S8F4SfbdlaOdJkR-aivDkaTEZIp_kKPsi7h7y1t4o0mmhh",
+    "size": 39,
+    "colors": ["white", "pink"],
+    "brand": "New Balance"
+  },
+  {
+    "id": 5,
+    "name": "Urban Flex Runner",
+    "category": "Giày thời trang unisex",
+    "price": 2280000,
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuADc5Inc5JyYLUqVWd6adIxuAduwzH28BLNkhZoQu3nWrlgruJLzVxev1cDwBvi_5pCqPqZQyjuyAeFcYk4MFERuQw2ZsvIPGKGulHaJwPu_8UU_InmIn54xVtPd6GqqDFABubIjAekO5ULNPNQr20kyAYLJKGFAf2cX66FmhN0t3KzY9laiJbT1VXhjyifpAjMZKS8wmYuH5Td9W-Rw75pq7kyYgSi0qbQ2EDkEbDfuh_ZiasG0ZIWceSxjz-LAQ5-DYooGoxBgtka",
+    "size": 41,
+    "colors": ["beige"],
+    "brand": "Adidas"
+  },
+  {
+    "id": 6,
+    "name": "React Phantom",
+    "category": "Giày chạy bộ nam",
+    "price": 3240000,
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBbCC1VXW-WDhCwbzk8XFPnsVGZY_iI8opsUcALmJBwKm24raxTVAxgpVY65ihvskUGtJSMcBmvTzKSzfkenB3qB6Yq45zH_UWRhpTSdumhqWMfxpBe3hjt_9VX2EI7yHTMaixp3gn8Ije_apQqjKs-_uRYy9Mcv0M3lgoE3lNbqZnGcDVPbL_2HYfk7QEYbCvn-tFxMsAvqfbkaDVjBUddcZeXASAHb8RbrbjZovw7Yk9KJNW7Oa6vXl7WLR6Ri3GbImL_arRqMCL-",
+    "size": 43,
+    "colors": ["multi-color"],
+    "brand": "Nike"
+  }
+]

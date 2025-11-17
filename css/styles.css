@@ -1,0 +1,48 @@
+/* Thêm các định nghĩa @tailwind tại đây nếu cần */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.material-symbols-outlined {
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+}
+
+:root {
+    --primary-color: #0df259;
+    --background-light: #f5f8f6;
+    --background-dark: #102216;
+}
+
+body {
+    font-family: 'Lexend', sans-serif;
+    background-color: var(--background-light);
+}
+
+.dark body {
+    background-color: var(--background-dark);
+}
+
+.text-primary {
+    color: var(--primary-color);
+}
+
+.bg-primary {
+    background-color: var(--primary-color);
+}
+
+.ring-primary {
+    --tw-ring-color: var(--primary-color);
+}
+
+.accent-primary {
+    accent-color: var(--primary-color);
+}
+
+.border-primary {
+    --tw-border-opacity: 1;
+    border-color: rgb(13 242 89 / var(--tw-border-opacity));
+}

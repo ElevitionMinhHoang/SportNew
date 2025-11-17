@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Giỏ hàng</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <header
+                class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/20 px-4 sm:px-10 py-3">
+                <div class="flex items-center gap-8">
+                    <a class="flex items-center gap-4 text-gray-800 dark:text-white" href="#">
+                        <div class="size-8 text-primary">
+                            <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M24 4C25.7818 14.2173 33.7827 22.2182 44 24C33.7827 25.7818 25.7818 33.7827 24 44C22.2182 33.7827 14.2173 25.7818 4 24C14.2173 22.2182 22.2182 14.2173 24 4Z"
+                                    fill="currentColor"></path>
+                            </svg>
+                        </div>
+                        <h2 class="text-gray-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">
+                            SPORTIVO</h2>
+                    </a>
+                </div>
+                <div class="hidden lg:flex flex-1 justify-center items-center gap-9">
+                    <a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal"
+                        href="#">Trang chủ</a>
+                    <a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal"
+                        href="#">Sản phẩm</a>
+                    <a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal"
+                        href="#">Về chúng tôi</a>
+                    <a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal"
+                        href="#">Liên hệ</a>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button
+                        class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 bg-gray-200 dark:bg-primary/20 text-gray-800 dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+                        <span class="material-symbols-outlined text-gray-700 dark:text-white">favorite</span>
+                    </button>
+                    <button
+                        class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 bg-gray-200 dark:bg-primary/20 text-gray-800 dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5 relative">
+                        <span class="material-symbols-outlined text-gray-700 dark:text-white">shopping_cart</span>
+                        <span id="cart-count"
+                            class="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-primary text-background-dark text-xs font-bold">0</span>
+                    </button>
+                    <button
+                        class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 bg-gray-200 dark:bg-primary/20 text-gray-800 dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+                        <span class="material-symbols-outlined text-gray-700 dark:text-white">person</span>
+                    </button>
+                    <button
+                        class="lg:hidden flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 bg-gray-200 dark:bg-primary/20 text-gray-800 dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+                        <span class="material-symbols-outlined text-gray-700 dark:text-white">menu</span>
+                    </button>
+                </div>
+            </header>
+            <main class="px-4 sm:px-10 lg:px-20 py-10">
+                <div class="flex flex-col max-w-7xl mx-auto">
+                    <div class="flex flex-wrap justify-between gap-3 p-4 mb-6">
+                        <div class="flex min-w-72 flex-col gap-3">
+                            <p class="text-gray-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">
+                                Giỏ hàng của bạn</p>
+                            <p class="text-gray-500 dark:text-gray-400 text-base font-normal leading-normal">Bạn có <span
+                                    id="cart-item-count">0</span> sản phẩm trong giỏ hàng</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 xl:gap-12">
+                        <div class="lg:col-span-2 bg-white dark:bg-black/20 rounded-lg p-4 sm:p-6">
+                            <div
+                                class="hidden sm:grid grid-cols-6 gap-4 border-b border-primary/20 pb-3 mb-4 text-xs font-bold uppercase text-gray-500 dark:text-gray-400">
+                                <div class="col-span-3">Sản phẩm</div>
+                                <div class="text-right">Giá</div>
+                                <div class="text-center">Số lượng</div>
+                                <div class="text-right">Tạm tính</div>
+                            </div>
+                            <div id="cart-items" class="space-y-4">
+                            </div>
+                            <div class="mt-6">
+                                <a class="inline-flex items-center gap-2 text-primary hover:underline font-semibold"
+                                    href="#">
+                                    <span class="material-symbols-outlined">arrow_back</span>
+                                    Tiếp tục mua sắm
+                                </a>
+                            </div>
+                        </div>
+                        <div class="lg:col-span-1">
+                            <div class="bg-white dark:bg-black/20 rounded-lg p-6 sticky top-10">
+                                <h2
+                                    class="text-gray-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-4 border-b border-primary/20">
+                                    Tóm tắt đơn hàng</h2>
+                                <div class="space-y-4 py-4 border-b border-primary/20">
+                                    <div class="flex justify-between text-gray-600 dark:text-gray-300">
+                                        <span>Tạm tính</span>
+                                        <span id="subtotal" class="font-medium">0₫</span>
+                                    </div>
+                                    <div class="flex justify-between text-gray-600 dark:text-gray-300">
+                                        <span>Phí vận chuyển</span>
+                                        <span id="shipping-fee" class="font-medium">0₫</span>
+                                    </div>
+                                </div>
+                                <div class="flex justify-between items-center py-4 text-lg font-bold text-gray-900 dark:text-white">
+                                    <span>Tổng cộng</span>
+                                    <span id="total-price">0₫</span>
+                                </div>
+                                <div class="mt-4">
+                                    <div class="flex">
+                                        <input
+                                            class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-l-md text-gray-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-gray-300 dark:border-primary/30 bg-white dark:bg-black/10 focus:border-primary/30 h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 px-4 text-base font-normal leading-normal"
+                                            placeholder="Nhập mã giảm giá" value="" />
+                                        <button
+                                            class="flex items-center justify-center rounded-r-md h-12 bg-gray-200 dark:bg-primary/20 text-gray-800 dark:text-white hover:bg-gray-300 dark:hover:bg-primary/30 px-4 text-sm font-bold">Áp
+                                            dụng</button>
+                                    </div>
+                                </div>
+                                <div class="mt-6">
+                                    <button
+                                        class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-md h-14 bg-primary text-background-dark gap-2 text-lg font-bold leading-normal tracking-[0.015em] min-w-0 px-6 transition-transform hover:scale-105">
+                                        <span>Tiến hành Thanh toán</span>
+                                        <span class="material-symbols-outlined">arrow_forward</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+            <footer
+                class="bg-white dark:bg-black/20 text-gray-600 dark:text-gray-300 mt-auto border-t border-primary/20">
+                <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <div class="space-y-4">
+                        <a class="flex items-center gap-3" href="#">
+                            <div class="size-8 text-primary">
+                                <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M24 4C25.7818 14.2173 33.7827 22.2182 44 24C33.7827 25.7818 25.7818 33.7827 24 44C22.2182 33.7827 14.2173 25.7818 4 24C14.2173 22.2182 22.2182 14.2173 24 4Z"
+                                        fill="currentColor"></path>
+                                </svg>
+                            </div>
+                            <span class="text-gray-900 dark:text-white text-xl font-bold">SPORTIVO</span>
+                        </a>
+                        <p class="text-sm">Trang phục và phụ kiện thể thao cho mọi người.</p>
+                        <div class="flex space-x-4">
+                            <a class="hover:text-primary" href="#"><svg aria-hidden="true" class="size-6"
+                                    fill="currentColor" viewBox="0 0 24 24">
+                                    <path clip-rule="evenodd"
+                                        d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                                        fill-rule="evenodd"></path>
+                                </svg></a>
+                            <a class="hover:text-primary" href="#"><svg aria-hidden="true" class="size-6"
+                                    fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84">
+                                    </path>
+                                </svg></a>
+                            <a class="hover:text-primary" href="#"><svg aria-hidden="true" class="size-6"
+                                    fill="currentColor" viewBox="0 0 24 24">
+                                    <path clip-rule="evenodd"
+                                        d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.94 13.94a.75.75 0 01-1.06 1.06L12 13.06l-3.88 3.88a.75.75 0 01-1.06-1.06L10.94 12 7.06 8.12a.75.75 0 011.06-1.06L12 10.94l3.88-3.88a.75.75 0 111.06 1.06L13.06 12l3.88 3.94z"
+                                        fill-rule="evenodd"></path>
+                                </svg></a>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-semibold uppercase text-gray-900 dark:text-white tracking-wider">Khám
+                            phá</h3>
+                        <ul class="mt-4 space-y-2">
+                            <li><a class="hover:text-primary" href="#">Trang chủ</a></li>
+                            <li><a class="hover:text-primary" href="#">Sản phẩm</a></li>
+                            <li><a class="hover:text-primary" href="#">Về chúng tôi</a></li>
+                            <li><a class="hover:text-primary" href="#">Liên hệ</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-semibold uppercase text-gray-900 dark:text-white tracking-wider">Hỗ trợ
+                        </h3>
+                        <ul class="mt-4 space-y-2">
+                            <li><a class="hover:text-primary" href="#">Trung tâm trợ giúp</a></li>
+                            <li><a class="hover:text-primary" href="#">Theo dõi đơn hàng</a></li>
+                            <li><a class="hover:text-primary" href="#">Chính sách đổi trả</a></li>
+                            <li><a class="hover:text-primary" href="#">Câu hỏi thường gặp</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-semibold uppercase text-gray-900 dark:text-white tracking-wider">Đăng ký
+                            nhận tin</h3>
+                        <p class="mt-4 text-sm">Nhận thông tin cập nhật về sản phẩm mới và ưu đãi đặc biệt.</p>
+                        <form class="mt-4 flex">
+                            <input
+                                class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-l-md text-gray-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-gray-300 dark:border-primary/30 bg-white dark:bg-black/10 focus:border-primary/30 h-10 placeholder:text-gray-400 dark:placeholder:text-gray-500 px-3 text-sm"
+                                id="email" name="email" placeholder="Nhập email của bạn" type="email" />
+                            <button
+                                class="flex items-center justify-center rounded-r-md h-10 bg-primary text-background-dark hover:bg-opacity-80 px-4 text-sm font-bold"
+                                type="submit">Đăng ký</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="border-t border-primary/20 mt-8 py-6">
+                    <p class="text-center text-sm text-gray-500 dark:text-gray-400">© 2024 SPORTIVO. Đã đăng ký bản
+                        quyền.</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="js/cart.js"></script>
+</body>
+
+</html>

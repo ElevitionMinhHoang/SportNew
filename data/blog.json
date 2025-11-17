@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "5 Mẹo Chọn Giày Chạy Bộ Hoàn Hảo",
+    "category": "BÀI VIẾT NỔI BẬT",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBV7dg7sNpjmQoBBTXYaB0sgePRZUlSv8dSj9oYWKyhl1XNqkKNGT-RTJ3TR1VHR-FRevTFpwjgHK5m_-qwUmNoYXvkFzU567bsrwJ6PBrn20k6d7gJUoe6apQV6nr-Zq6cvfamS-g5quOk8LfybrnZLuXzOAKThXy5JpWN6ASyfiU7gQsMELtSJp4d3WLULWLEBQyjeb0CAf4R-_9noQzYpi0vMpihVvjJMi67hIcap2-FTsC59rGQpyw9Fa1OBikkIiy9Mn17EulB",
+    "excerpt": "Đừng để việc chọn sai giày cản bước chạy của bạn. Khám phá ngay những bí quyết từ chuyên gia để tìm được người bạn đồng hành lý tưởng trên mọi cung đường.",
+    "date": "15 tháng 7, 2024"
+  },
+  {
+    "id": 2,
+    "title": "Hướng dẫn tập HIIT cho người mới bắt đầu",
+    "category": "TẬP LUYỆN",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAqvwNaS0NGYvm4PKXSNpLif2hQvup7ejhfc4L7EiOS9fU1yePH2YrXrzTRCu2Tk1QDdaRnsSmwgwgrP4wQW7YKcfsfhZx0X2AVrRMP43DfvvY9PKgFfa8Jj-l8cKrS2cCIu-Zksz_3vJ-paTqOkHWMZFvPq8GXxdPeag9kWoLAeuuGt9sXUmmkxPa3zEDTKbJiBMvgzXG92UXmWvZ22Kvb3E3i94RsSg3e-kGPPdPUvS8WoJ1_GpLuKZNCblrQg7hl5AstfXP91BXx",
+    "excerpt": "Khám phá cách tập HIIT hiệu quả để đốt cháy mỡ thừa và cải thiện thể lực chỉ trong thời gian ngắn.",
+    "date": "10 tháng 7, 2024"
+  },
+  {
+    "id": 3,
+    "title": "Lợi ích của Yoga đối với vận động viên",
+    "category": "YOGA",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDkkQ9DD5xFtflUJB3vP7tTSyN_vwehMjC9mxn79wvXKSA4Dw5whqMdrQcdK_kywH2GhzlNCIfP9tRUpt7ap8h4rsmtzXGGAc46EofGN0bGG9EfFV1R3NsnGBcqXDwAf2YoYwvh7ZcnrzYkQz6QKdfSQZTV6B97wWpV5c-9FSvHhuQsrllxfwxJcaPAomptdn2pb3MZCCGfBf4z_YqvepIieJaGs2qe0_iMdYfSZXv9pnVBkBn0PKAorKssYrGpURldPzBaz2ifSair",
+    "excerpt": "Tìm hiểu những lợi ích tuyệt vời mà yoga mang lại cho sự dẻo dai và phục hồi của vận động viên.",
+    "date": "5 tháng 7, 2024"
+  },
+  {
+    "id": 4,
+    "title": "Top 10 thực phẩm phục hồi cơ bắp",
+    "category": "DINH DƯỠNG",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCcpfGeWv6Ib0oERdkeN4TGxLTyRaRsxfIViarbI5jOPteP4H7Bpvc9RrEPL5JvT7WixqrMlN6qHOQB7Hm_8ZLmb-mb2b4dVrK3hKyS3buE1UzvmDxeVKnt7JAQd_oeCw7IDKvYBOm6jaxqa90DCVGMzMtV4qc5W4X17GLewlz6mwuQXXeknaRnbWSWKpjrYlNptAa05PS78HdLYW3i9cKxAdMLq2XHbxvTGWPtyZiItn4PdeytGAuqQpzL2_2KRehlEfqJjRy0hxpU",
+    "excerpt": "Bổ sung ngay những thực phẩm này vào chế độ ăn để giúp cơ bắp phục hồi nhanh chóng sau buổi tập.",
+    "date": "1 tháng 7, 2024"
+  }
+]
